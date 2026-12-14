@@ -47,9 +47,9 @@ export default function App() {
           preset="silk"
           pattern="dot"
           wave="silk"
-          color="#d2ff00"
+          color={theme === 'dark' ? '#d2ff00' : '#82AD36'}
           backgroundColor="rgba(0,0,0,0)"
-          opacity={0.85}
+          opacity={theme === 'dark' ? 0.85 : 0.36}
           speed={0.35}
           spacing={9}
           depth={0.95}
@@ -67,7 +67,7 @@ export default function App() {
       <div className="relative z-10">
         <a
           href="#main"
-          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] focus:bg-accent focus:px-4 focus:py-2 focus:text-on-accent"
+          className="sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-[60] bg-action focus:px-4 focus:py-2 focus:text-on-accent"
         >
           Skip to content
         </a>

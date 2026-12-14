@@ -164,7 +164,7 @@ export default function Contact() {
             </div>
             <button
               type="submit"
-              className="label bg-accent px-6 py-3 text-on-accent transition-opacity hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
+              className="label bg-action px-6 py-3 text-on-accent transition-opacity hover:opacity-90 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent"
             >
               Open email to send
             </button>

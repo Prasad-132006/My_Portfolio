@@ -44,7 +44,7 @@ export default function Hero() {
               <button
                 type="button"
                 onClick={() => scrollTo('projects')}
-                className="inline-flex items-center bg-accent px-5 py-3 label text-black transition-opacity hover:opacity-85"
+                className="inline-flex items-center bg-action px-5 py-3 label !text-black transition-opacity hover:opacity-85"
               >
                 Explore my work
               </button>

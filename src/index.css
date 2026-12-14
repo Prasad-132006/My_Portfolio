@@ -10,18 +10,24 @@
 ---------------------------------------- */
 
 :root {
-  --color-bg: #FAFAF8;
-  --color-text: #171717;
-  --color-muted: #62625C;
-  --color-accent: #8A9A5B;
-  --color-border: #E5E5E0;
+  --color-bg: #F8F9F6;
+  --color-text: #151712;
+  --color-muted: #50554B;
+  --color-accent: #587A17;
+  --color-action: #D7FF4F;
+  --color-on-accent: #0B0B0A;
+  --color-border: #DDE1D8;
+}
+
+:root.light {
+  --color-surface: rgb(255 255 255 / 80%);
 }
 
 :root.dark {
   --color-bg: #0B0B0A;
   --color-text: #F5F5F0;
   --color-muted: #C0C0B8;
-  --color-accent: #D7FF4F;
+  --color-accent: var(--color-action);
   --color-border: #292927;
 }
 
@@ -61,8 +67,8 @@ body {
 ---------------------------------------- */
 
 ::selection {
-  background: var(--color-accent);
-  color: #0B0B0A;
+  background: var(--color-action);
+  color: var(--color-on-accent);
 }
 
 /* ----------------------------------------
@@ -103,6 +109,10 @@ button {
   font: inherit;
 }
 
+.bg-action {
+  background-color: var(--color-action);
+}
+
 /* ----------------------------------------
    LAYOUT UTILITIES
 ---------------------------------------- */
@@ -127,6 +137,9 @@ button {
 
 .label {
   @apply text-xs uppercase tracking-widest;
+}
+
+.label:where(:not(.text-on-accent)) {
   color: var(--color-muted);
 }
 
@@ -162,7 +175,7 @@ button {
 }
 
 :root:not(.dark) .hero-copy-backdrop::before {
-  background: radial-gradient(ellipse at 28% 48%, rgba(250, 250, 248, 0.94) 0%, rgba(250, 250, 248, 0.72) 42%, rgba(250, 250, 248, 0) 78%);
+  background: radial-gradient(ellipse at 28% 48%, rgba(248, 249, 246, 0.94) 0%, rgba(248, 249, 246, 0.72) 42%, transparent 78%);
 }
 
 @media (max-width: 639px) {
@@ -172,7 +185,7 @@ button {
   }
 
   :root:not(.dark) .hero-copy-backdrop::before {
-    background: radial-gradient(ellipse at 35% 45%, rgba(250, 250, 248, 0.95) 0%, rgba(250, 250, 248, 0.76) 52%, rgba(250, 250, 248, 0) 100%);
+    background: radial-gradient(ellipse at 35% 45%, rgba(248, 249, 246, 0.95) 0%, rgba(248, 249, 246, 0.76) 52%, transparent 100%);
   }
 }
 
